@@ -1,0 +1,244 @@
+{
+  "title": "Upgrade project SPOnlineSiteGame-client-side-solution to v1.24.1",
+  "steps": [
+    {
+      "title": "REQUIRED: @microsoft/sp-core-library (FN001001)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package @microsoft/sp-core-library\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE @microsoft/sp-core-library@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -SE @microsoft/sp-core-library@1.24.1\"])",
+      "line": 19,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/sp-lodash-subset (FN001002)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package @microsoft/sp-lodash-subset\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE @microsoft/sp-lodash-subset@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -SE @microsoft/sp-lodash-subset@1.24.1\"])",
+      "line": 23,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/sp-office-ui-fabric-core (FN001003)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package @microsoft/sp-office-ui-fabric-core\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE @microsoft/sp-office-ui-fabric-core@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -SE @microsoft/sp-office-ui-fabric-core@1.24.1\"])",
+      "line": 24,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/sp-webpart-base (FN001004)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package @microsoft/sp-webpart-base\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE @microsoft/sp-webpart-base@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -SE @microsoft/sp-webpart-base@1.24.1\"])",
+      "line": 22,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/sp-property-pane (FN001021)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package @microsoft/sp-property-pane\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE @microsoft/sp-property-pane@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -SE @microsoft/sp-property-pane@1.24.1\"])",
+      "line": 21,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/sp-component-base (FN001023)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package @microsoft/sp-component-base\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE @microsoft/sp-component-base@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -SE @microsoft/sp-component-base@1.24.1\"])",
+      "line": 20,
+      "file": "package.json"
+    },
+    {
+      "title": "OPTIONAL: @microsoft/sp-adaptive-card-extension-base (FN001034)",
+      "description": "### OPTIONAL\r\n\r\nInstall SharePoint Framework dependency package @microsoft/sp-adaptive-card-extension-base\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE @microsoft/sp-adaptive-card-extension-base@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -SE @microsoft/sp-adaptive-card-extension-base@1.24.1\"])",
+      "line": 14,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/sp-module-interfaces (FN002002)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @microsoft/sp-module-interfaces\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @microsoft/sp-module-interfaces@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -DE @microsoft/sp-module-interfaces@1.24.1\"])",
+      "line": 42,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/eslint-plugin-spfx (FN002022)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @microsoft/eslint-plugin-spfx\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @microsoft/eslint-plugin-spfx@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -DE @microsoft/eslint-plugin-spfx@1.24.1\"])",
+      "line": 28,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/eslint-config-spfx (FN002023)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @microsoft/eslint-config-spfx\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @microsoft/eslint-config-spfx@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -DE @microsoft/eslint-config-spfx@1.24.1\"])",
+      "line": 29,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/spfx-web-build-rig (FN002030)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @microsoft/spfx-web-build-rig\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @microsoft/spfx-web-build-rig@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -DE @microsoft/spfx-web-build-rig@1.24.1\"])",
+      "line": 30,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @microsoft/spfx-heft-plugins (FN002034)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @microsoft/spfx-heft-plugins\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @microsoft/spfx-heft-plugins@1.24.1`](command:codetour.sendTextToTerminal?[\"npm i -DE @microsoft/spfx-heft-plugins@1.24.1\"])",
+      "line": 31,
+      "file": "package.json"
+    },
+    {
+      "title": "RECOMMENDED: .yo-rc.json version (FN010001)",
+      "description": "### RECOMMENDED\r\n\r\nUpdate version in .yo-rc.json\r\n\r\n\r\n```json\r\n{\n  \"@microsoft/generator-sharepoint\": {\n    \"version\": \"1.24.1\"\n  }\n}\r\n```",
+      "line": 8,
+      "file": ".yo-rc.json"
+    },
+    {
+      "title": "REQUIRED: serialize-javascript (FN027004)",
+      "description": "### REQUIRED\r\n\r\nInstall SharePoint Framework dev dependency package serialize-javascript\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE serialize-javascript@^7.1.3`](command:codetour.sendTextToTerminal?[\"npm i -DE serialize-javascript@^7.1.3\"])",
+      "line": 26,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: react (FN001008)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package react\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE react@18.3.1`](command:codetour.sendTextToTerminal?[\"npm i -SE react@18.3.1\"])",
+      "line": 16,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: react-dom (FN001009)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dependency package react-dom\r\n\r\nExecute the following command:\r\n\r\n[`npm i -SE react-dom@18.3.1`](command:codetour.sendTextToTerminal?[\"npm i -SE react-dom@18.3.1\"])",
+      "line": 17,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @types/react (FN002015)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @types/react\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @types/react@18.2.79`](command:codetour.sendTextToTerminal?[\"npm i -DE @types/react@18.2.79\"])",
+      "line": 39,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @types/react-dom (FN002016)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @types/react-dom\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @types/react-dom@18.2.25`](command:codetour.sendTextToTerminal?[\"npm i -DE @types/react-dom@18.2.25\"])",
+      "line": 40,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @rushstack/heft (FN002031)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package @rushstack/heft\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @rushstack/heft@1.3.2`](command:codetour.sendTextToTerminal?[\"npm i -DE @rushstack/heft@1.3.2\"])",
+      "line": 32,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: tsconfig.json watchOptions.excludeDirectories property (FN012021)",
+      "description": "### REQUIRED\r\n\r\nUpdate tsconfig.json watchOptions.excludeDirectories property\r\n\r\n\r\n```json\r\n{\n  \"watchOptions\": {\n    \"excludeDirectories\": [\"**/teams\",\"**/temp/copilot\"]\n  }\n}\r\n```",
+      "line": 1,
+      "file": "tsconfig.json"
+    },
+    {
+      "title": "REQUIRED: @types/react (FN020001)",
+      "description": "### REQUIRED\r\n\r\nAdd resolution for package @types/react\r\n\r\n\r\n```json\r\n{\n  \"resolutions\": {\n    \"@types/react\": \"18.2.79\"\n  }\n}\r\n```",
+      "line": 48,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: package.json engines.node (FN021003)",
+      "description": "### REQUIRED\r\n\r\nUpdate package.json engines.node property\r\n\r\n\r\n```json\r\n{\n  \"engines\": {\n    \"node\": \">=22.14.0 <23.0.0 || >=24.0.0 <25.0.0 || >=26.0.0 <27.0.0\"\n  }\n}\r\n```",
+      "line": 6,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @rushstack/heft (FN027001_REMOVE)",
+      "description": "### REQUIRED\r\n\r\nRemove existing SharePoint Framework override dependency package @rushstack/heft\r\n\r\nExecute the following command:\r\n\r\n[`npm pkg delete overrides.@rushstack/heft`](command:codetour.sendTextToTerminal?[\"npm pkg delete overrides.@rushstack/heft\"])",
+      "line": 45,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @rushstack/heft (FN027001)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework override dependency package @rushstack/heft\r\n\r\nExecute the following command:\r\n\r\n[`npm pkg set overrides.@rushstack/heft=1.3.2`](command:codetour.sendTextToTerminal?[\"npm pkg set overrides.@rushstack/heft=1.3.2\"])",
+      "line": 45,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: qs (FN027002)",
+      "description": "### REQUIRED\r\n\r\nInstall SharePoint Framework dev dependency package qs\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE qs@>=6.15.2`](command:codetour.sendTextToTerminal?[\"npm i -DE qs@>=6.15.2\"])",
+      "line": 26,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: uuid (FN027003)",
+      "description": "### REQUIRED\r\n\r\nInstall SharePoint Framework dev dependency package uuid\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE uuid@>=11.1.1`](command:codetour.sendTextToTerminal?[\"npm i -DE uuid@>=11.1.1\"])",
+      "line": 26,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: eslint-plugin-react-hooks (FN002025)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package eslint-plugin-react-hooks\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE eslint-plugin-react-hooks@5.2.0`](command:codetour.sendTextToTerminal?[\"npm i -DE eslint-plugin-react-hooks@5.2.0\"])",
+      "line": 41,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: eslint (FN002024)",
+      "description": "### REQUIRED\r\n\r\nUpgrade SharePoint Framework dev dependency package eslint\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE eslint@9.37.0`](command:codetour.sendTextToTerminal?[\"npm i -DE eslint@9.37.0\"])",
+      "line": 37,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: eslint.config.js (FN015016)",
+      "description": "### REQUIRED\r\n\r\nAdd file eslint.config.js\r\n\r\nExecute the following command:\r\n\r\n[`@'\nconst spfxProfile = require('@microsoft/eslint-config-spfx/lib/flat-profiles/react');\n\nmodule.exports = [\n  ...spfxProfile,\n  {\n    files: ['**/*.ts', '**/*.tsx'],\n    languageOptions: {\n      parserOptions: {\n        tsconfigRootDir: __dirname,\n        project: './tsconfig.json'\n      }\n    }\n  }\n];\n'@ | Out-File -FilePath \"eslint.config.js\"`](command:codetour.sendTextToTerminal?[\"@'\nconst spfxProfile = require('@microsoft/eslint-config-spfx/lib/flat-profiles/react');\n\nmodule.exports = [\n  ...spfxProfile,\n  {\n    files: ['**/*.ts', '**/*.tsx'],\n    languageOptions: {\n      parserOptions: {\n        tsconfigRootDir: __dirname,\n        project: './tsconfig.json'\n      }\n    }\n  }\n];\n'@ | Out-File -FilePath \"eslint.config.js\"\"])",
+      "line": 1,
+      "directory": ""
+    },
+    {
+      "title": "REQUIRED: .eslintrc.js (FN015008)",
+      "description": "### REQUIRED\r\n\r\nRemove file .eslintrc.js\r\n\r\nExecute the following command:\r\n\r\n[`Remove-Item \".eslintrc.js\"`](command:codetour.sendTextToTerminal?[\"Remove-Item \".eslintrc.js\"\"])",
+      "line": 1,
+      "file": ".eslintrc.js"
+    },
+    {
+      "title": "REQUIRED: @rushstack/eslint-config (FN002021)",
+      "description": "### REQUIRED\r\n\r\nRemove SharePoint Framework dev dependency package @rushstack/eslint-config\r\n\r\nExecute the following command:\r\n\r\n[`npm un -D @rushstack/eslint-config`](command:codetour.sendTextToTerminal?[\"npm un -D @rushstack/eslint-config\"])",
+      "line": 27,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @typescript-eslint/parser (FN002032)",
+      "description": "### REQUIRED\r\n\r\nRemove SharePoint Framework dev dependency package @typescript-eslint/parser\r\n\r\nExecute the following command:\r\n\r\n[`npm un -D @typescript-eslint/parser`](command:codetour.sendTextToTerminal?[\"npm un -D @typescript-eslint/parser\"])",
+      "line": 35,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @types/heft-jest (FN002035)",
+      "description": "### REQUIRED\r\n\r\nRemove SharePoint Framework dev dependency package @types/heft-jest\r\n\r\nExecute the following command:\r\n\r\n[`npm un -D @types/heft-jest`](command:codetour.sendTextToTerminal?[\"npm un -D @types/heft-jest\"])",
+      "line": 33,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: @types/jest (FN002036)",
+      "description": "### REQUIRED\r\n\r\nInstall SharePoint Framework dev dependency package @types/jest\r\n\r\nExecute the following command:\r\n\r\n[`npm i -DE @types/jest@30.0.0`](command:codetour.sendTextToTerminal?[\"npm i -DE @types/jest@30.0.0\"])",
+      "line": 26,
+      "file": "package.json"
+    },
+    {
+      "title": "REQUIRED: Scss file import (FN022001)",
+      "description": "### REQUIRED\r\n\r\nRemove scss file import\r\n\r\n\r\n```scss\r\n@import '~@fluentui/react/dist/sass/References.scss'\r\n```",
+      "line": 1,
+      "file": "src/webparts/siteGame/components/SiteGame.module.scss"
+    },
+    {
+      "title": "OPTIONAL: Scss file import (FN022002)",
+      "description": "### OPTIONAL\r\n\r\nAdd scss file import\r\n\r\n\r\n```scss\r\n@import 'pkg:@fluentui/react/dist/sass/References.scss'\r\n```",
+      "line": 1,
+      "file": "src/webparts/siteGame/components/GameCharacterSelector/GameCharacterSelector.module.scss"
+    },
+    {
+      "title": "OPTIONAL: Scss file import (FN022002)",
+      "description": "### OPTIONAL\r\n\r\nAdd scss file import\r\n\r\n\r\n```scss\r\n@import 'pkg:@fluentui/react/dist/sass/References.scss'\r\n```",
+      "line": 1,
+      "file": "src/webparts/siteGame/components/PlayerSelectionModal/PlayerSelectionModal.module.scss"
+    },
+    {
+      "title": "OPTIONAL: Scss file import (FN022002)",
+      "description": "### OPTIONAL\r\n\r\nAdd scss file import\r\n\r\n\r\n```scss\r\n@import 'pkg:@fluentui/react/dist/sass/References.scss'\r\n```",
+      "line": 1,
+      "file": "src/webparts/siteGame/components/SiteGame.module.scss"
+    },
+    {
+      "title": "OPTIONAL: Run npm dedupe (FN017001)",
+      "description": "### OPTIONAL\r\n\r\nIf, after upgrading npm packages, when building the project you have errors similar to: \"error TS2345: Argument of type 'SPHttpClientConfiguration' is not assignable to parameter of type 'SPHttpClientConfiguration'\", try running 'npm dedupe' to cleanup npm packages.\r\n\r\nExecute the following command:\r\n\r\n[`npm dedupe`](command:codetour.sendTextToTerminal?[\"npm dedupe\"])",
+      "line": 1,
+      "file": "package.json"
+    },
+    {
+      "file": ".tours/upgrade.tour",
+      "title": "RECOMMENDED: Delete tour",
+      "description": "### THAT'S IT!!!\r\nOnce you have tested that your upgrade is successful, you can delete the `.tour` folder and its contents. Otherwise, you'll be prompted to launch this CodeTour every time you open this project."
+    }
+  ]
+}
